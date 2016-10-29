@@ -1,1 +1,1 @@
-Welcome to the megaApp wiki!
+Willkommen in der Wiki der erstbesten (und einzigen) Gruppe für das agile Bachelor-Projekt AI.
