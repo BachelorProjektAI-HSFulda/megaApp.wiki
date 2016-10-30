@@ -12,7 +12,7 @@
 3. Konfigurationsmöglichkeiten der Oberflächen (beispielsweise der Startseite mit Einstiegsorten)
 
 # weitere Aspekte:
-1. Ein Mitarbeiter sucht eher über Aktenplan, -zeichen oder findet Akten über Querverweise, als dass er über (Teil-)Bezeichnungen sucht.
+1. Ein Mitarbeiter sucht eher über Aktenplan, -zeichen oder findet Akten über Querverweise (z.B. Akten, die einem Kollegen zugeordnet sind), als dass er über (Teil-)Bezeichnungen sucht.
 
 # Nichtfunktionales:
 1. das System muss dynamisch skalierbar sein und sich der Menge der zu verwaltenden oder darzustellenden Informationen und Objekte anpassen
