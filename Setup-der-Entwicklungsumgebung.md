@@ -11,6 +11,14 @@ Das zu entwickelnde Frontend für Synacta soll als App für Desktops und Handhel
 * Git Repo clonen
 * Fertig
 
+## Struktur
+
+megaApp
+├── megaDesktopApp (Electron)
+├── megaMobileApp  (Cordova)
+└── core           (gemeinsames JS)
+
+
 # Building Pipeline
 
 ...to be continued
