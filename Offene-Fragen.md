@@ -4,3 +4,4 @@ Hier sind gesammelt einige offene Fragen für zukünftige Gespräche mit dem Kun
 - Wie werden Akten angezeigt? Was beinhaltet eine Akte alles? Mehrere Dokumente? Weitere Akten? Prinzipiell dynamisch.
 - Wie werden Dokumente angezeigt? Meta-Daten? Noch mehr?
 - Wird die Organisationseinheit im User gespeichert oder zu jedem Start abgefragt?
+- Sollen benutzerbezogene Daten wie Favoriten auf dem Gerät gespeichert werden? (Würde die Bedienbarkeit deutlich verbessern, daher womöglich dem Kunden vorschlagen)
