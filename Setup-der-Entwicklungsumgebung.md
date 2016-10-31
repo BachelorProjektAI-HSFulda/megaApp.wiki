@@ -9,6 +9,9 @@ Das zu entwickelnde Frontend für Synacta soll als App für Desktops und Handhel
 # Referenzen
 
 [Node JS Download](https://nodejs.org/en/)
+
 [Cordova Installation](https://cordova.apache.org/docs/en/latest/guide/cli/)
+
 [Electron Installation](http://electron.atom.io/docs/tutorial/quick-start/)
+
 [TypeScript Installation](https://www.typescriptlang.org/docs/tutorial.html)
