@@ -12,6 +12,8 @@ Das zu entwickelnde Frontend für Synacta soll als App für Desktops und Handhel
 
 [Cordova Installation](https://cordova.apache.org/docs/en/latest/guide/cli/)
 
-[Electron Installation](http://electron.atom.io/docs/tutorial/quick-start/)
+[Electron Installation](https://www.npmjs.com/package/electron)
+
+[Electron Guide](http://electron.atom.io/docs/tutorial/quick-start/)
 
 [TypeScript Installation](https://www.typescriptlang.org/docs/tutorial.html)
