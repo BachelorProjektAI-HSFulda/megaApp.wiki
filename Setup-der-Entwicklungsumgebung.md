@@ -2,6 +2,15 @@
 
 Das zu entwickelnde Frontend für Synacta soll als App für Desktops und Handhelds entwickelt werden. Dafür werden als Framework Electron (Desktop) und Cordova (Mobile) verwendet, die beide als Npm-Package (Node.js) zur Verfügung gestellt werden. Zusätzlich kann TypeScript (ebenfalls ein Npm-Package) als JavaScript Präprozessor benutzt werden.
 
+## Vorgehen
+
+* Node.js installieren
+* Cordova npm installieren
+* Electron npm installieren
+* Typescript npm installieren
+* Git Repo clonen
+* Fertig
+
 # Building Pipeline
 
 ...to be continued
