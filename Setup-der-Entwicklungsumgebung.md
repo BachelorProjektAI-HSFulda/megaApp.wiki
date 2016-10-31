@@ -13,7 +13,8 @@ Das zu entwickelnde Frontend für Synacta soll als App für Desktops und Handhel
 
 ## Struktur
 
-megaApp
+
+megaApp/
 
 ├── megaDesktopApp (Electron)
 
