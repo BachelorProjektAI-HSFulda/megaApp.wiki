@@ -12,3 +12,5 @@ Eine Akte hat Meta-Daten. Über diese Meta-Daten ließen sich verwandte bzw. äh
 - gleicher Sachbearbeiter
 - ähnliche Vorgänge?
 - vorkommende Personen
+
+Weitere Recherche beim Kunden könnte nützlichere Kontexte ergeben.
