@@ -14,6 +14,7 @@ Das zu entwickelnde Frontend für Synacta soll als App für Desktops und Handhel
 ## Struktur
 
 megaApp
+
 ├── megaDesktopApp (Electron)
 
 ├── megaMobileApp  (Cordova)
