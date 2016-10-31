@@ -18,3 +18,17 @@ Die statischen Bestandteile ergeben sich aus der existenten Struktur beschrieben
 - Container-Document-Struktur (Referenz: Filesystem)
 - Aktenplan (Baum-Struktur, fix mit Tiefe 4)
 - Organisationsplan (Baum-Struktur)
+
+## Datenstrukturen
+
+In der Anwendung werden verschiedene Datenstrukturen realisiert, die hier grob dokumentiert werden.
+
+### User
+
+**Felder**
+
+- Access-Token
+- Einstellungen
+  + Standard Organisation
+  + Favoriten
+  + Zuletzt besuchte Dokumente
