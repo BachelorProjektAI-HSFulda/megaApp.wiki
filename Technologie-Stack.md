@@ -15,17 +15,45 @@ Dazu kommen grundlegende Technologien wie:
 - Gulp
 - Bower
 
+**Sehr zu empfehlen sind die Tutorials auf video2brain!** Dauer eines Tutorials etwa 4 Stunden. Nach etwa 2 Stunden hat man aber bereits die Basics drauf und den groben Überblick.
+
 ## Mobile
 
 ### Ionic
 
 Ionic 2 als SDK bringt in seiner Welt bereits die Technologien Angular, Cordova, Gulp, NodeJS, Bower und Sass unter. Ionic stellt fertige Frontend-Module mittels Angular2 und SCSS zur Verfügung. Ionic liefert darüber hinaus die Native-API von durch Cordova, mit welcher der Zugriff auf Mobil-Geräte spezifische Funktionen möglich ist.
 
+**Material**
+
+- [Ionic Docs](http://ionicframework.com/docs/v2/)
+- [Build a Todo App](http://www.joshmorony.com/build-a-todo-app-from-scratch-with-ionic-2-video-tutorial/)
+- [Angular and Ionic Concepts](http://www.joshmorony.com/ionic-2-first-look-series-new-angular-2-concepts-syntax/)
+- [Video2Brain: Ionic Grundlagen](https://www.video2brain.com/de/videotraining/ionic-grundlagen)
+- [Ionic Creator: Create UI with a UI](http://ionic.io/products/creator?utm_source=ionichome&utm_medium=sectional&utm_campaign=Creator%20Framework%20CTA)
+
 ## Desktop
 
 ### Electron
 
 Electron bietet nativen Zugriff auf Desktop-Systeme. Electron selbst instantiiert die durch Angular2 gebaute Webanwendung als System-Prozess und stellt ein auf Chromium basiertes Fenster für die Ausführung zur Verfügung.
+
+- [Electron Docs](http://electron.atom.io/docs/)
+- [How Angular and Electron work together](http://onehungrymind.com/electron-angular-2-things/)
+- [Electrogram example app](https://github.com/onehungrymind/electrogram/blob/master/src/app/app.ts)
+- [Electron Boilerplate](https://github.com/szwacz/electron-boilerplate)
+
+### Integration
+
+Um beide Welten zu verbinden muss der Code gegliedert werden in einen Core Part und den Device-spezifischen Part. Der Core enthält dabei Services, die die API ansprechen. Die spezifischen Views dagegen werden in der entsprechenden Welt gebaut. Also hier Electron oder Ionic. Das ist nötig, damit je nachdem auch in der View auf die speziellen Gegebenheiten der Welt eingegangen werden kann. Platform-spezifische native Dienste und die UX.
+
+Alternativ zu diesem Weg kann auch für alle Plattformen die gleiche View verwendet werden. Dadurch wird es aber schwieriger auf native Funktionen zuzugreifen. Außerdem macht es sicherlich Sinn, eine View auf mobilen Geräten anders aufzubauen als auf Desktop-Geräten. Hier besteht aber noch Diskussionspotential.
+
+Bisher konnte keine sinnige Integration zwischen Ionic und Electron gefunden werden, weshalb der Projektaufbau für dieses Projekt erst erstellt/konzipiert werden muss.
+
+**Material**
+
+- [Ionic and Electron starter app](https://github.com/eristoddle/Ionic2-electron-starter)
+- [Streamlining Desktop and Mobile Development](http://alexbergin.com/2015/streamlining-desktop-and-mobile-app-development)
 
 ## Übergreifend / Core
 
@@ -34,6 +62,14 @@ Electron bietet nativen Zugriff auf Desktop-Systeme. Electron selbst instantiier
 Angular2 ist ein Framework welches JavaScript (bzw. TypeScript) mit einigen etablierten Konzepten aus der Objekt-Orientierung ausstattet. Damit ergibt sich bereits ein bestimmtes Vorgehen. Darüber hinaus 
 
 WebPack baut aus dem Angular2-Code eine valide HTML/CSS/JS Webseite.
+
+**Material**
+
+- [Angular Docs](https://angular.io/docs/ts/latest/)
+- [NgConf: Basic Concepts of Angular 2](https://youtu.be/WAPQF_GA7Qg)
+- [Video2Brain: Angular 2 Grundlagen](https://www.video2brain.com/de/videotraining/angular-2-grundlagen)
+- [Angular Quickstart Project](https://angular.io/docs/ts/latest/quickstart.html)
+- [Angular Architecture Overview](https://angular.io/docs/ts/latest/guide/architecture.html)
 
 ### NodeJS
 
