@@ -45,6 +45,18 @@ SASS ist ein CSS-Preprozessor welcher Objekt-orientierte Konzepte in die CSS-Wel
 
 SASS wird von Ionic eingesetzt.
 
+## Node-Module
+
+### Genutzt von Angular2
+
+RxJS ist eine Bibliothek um Ereignisse und asynchrone Prozesse zu überwachen. Darüber können die HTTP-Aufrufe von Angular gesteuert werden.
+
+zone.js
+
+reflect-metadata
+
+systemjs: Modul Loader für ES2015 Module
+
 ## Tools
 
 ### Git
