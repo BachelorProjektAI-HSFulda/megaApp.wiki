@@ -26,6 +26,7 @@ Ionic 2 als SDK bringt in seiner Welt bereits die Technologien Angular, Cordova,
 **Material**
 
 - [Ionic Docs](http://ionicframework.com/docs/v2/)
+- [Get it working in Visual Studio](https://taco.visualstudio.com/en-us/docs/tutorial-ionic/)
 - [Build a Todo App](http://www.joshmorony.com/build-a-todo-app-from-scratch-with-ionic-2-video-tutorial/)
 - [Angular and Ionic Concepts](http://www.joshmorony.com/ionic-2-first-look-series-new-angular-2-concepts-syntax/)
 - [Video2Brain: Ionic Grundlagen](https://www.video2brain.com/de/videotraining/ionic-grundlagen)
