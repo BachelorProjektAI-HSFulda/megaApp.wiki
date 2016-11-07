@@ -71,6 +71,7 @@ WebPack baut aus dem Angular2-Code eine valide HTML/CSS/JS Webseite.
 - [Video2Brain: Angular 2 Grundlagen](https://www.video2brain.com/de/videotraining/angular-2-grundlagen)
 - [Angular Quickstart Project](https://angular.io/docs/ts/latest/quickstart.html)
 - [Angular Architecture Overview](https://angular.io/docs/ts/latest/guide/architecture.html)
+- [How the HttpModule works](https://medium.com/google-developer-experts/angular-2-introduction-to-new-http-module-1278499db2a0#.8si9ap7ad)
 
 ### NodeJS
 
