@@ -27,7 +27,7 @@ Dazu kommen grundlegende Technologien wie:
 ### TypeScript
 
 TypeScript ist eine Erweiterung von JavaScript, welche die unkomplizierte Typisierung (also Klassen, Interfaces, Moduls, Vererbung et cetera) innerhalb von der gewohnten JavaScript-Syntax erlaubt und fördert.
-TypeScript harmoniert stark mit dem von uns gewählten Task-Runner Grunt, kompliert den geschriebenen Code in das von Browsern gleichermaßen wie bei JavaScript-Komplierungen interpretierbare ECMA Script und arbeitet mit allen Technologien, die wir nutzen wollen, zusammen.
+TypeScript harmoniert stark mit dem von uns gewählten Task-Runner Grunt, kompiliert den geschriebenen Code in das von Browsern gleichermaßen wie bei JavaScript-Komplierungen interpretierbare ECMA Script und arbeitet mit allen Technologien, die wir nutzen wollen, zusammen.
 Da sowohl TypeScript als auch Visual Studio ursprünglich von Microsoft stammen, sind auch diese beiden Komponenten aufeinander abgestimmt.
 
 ### CSS (Cascading Style Sheets)
