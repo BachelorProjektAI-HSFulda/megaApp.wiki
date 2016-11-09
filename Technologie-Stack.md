@@ -3,6 +3,11 @@ Der aktuelle Technologie-Stack verwendet die beiden SDKs:
 - Ionic 2 (Mobile)
 - Electron (Desktop)
 
+Sowie die Sprachen/Skripte:
+
+- CSS
+- TypeScript
+
 Dazu kommen grundlegende Technologien wie:
 
 - Angular2
@@ -16,6 +21,18 @@ Dazu kommen grundlegende Technologien wie:
 - Bower
 
 **Sehr zu empfehlen sind die Tutorials auf video2brain!** Dauer eines Tutorials etwa 4 Stunden. Nach etwa 2 Stunden hat man aber bereits die Basics drauf und den groben Überblick.
+
+## Sprachen
+
+### TypeScript
+
+TypeScript ist eine Erweiterung von JavaScript, welche die unkomplizierte Typisierung (also Klassen, Interfaces, Moduls, Vererbung et cetera) innerhalb von der gewohnten JavaScript-Syntax erlaubt und fördert.
+TypeScript harmoniert stark mit dem von uns gewählten Task-Runner Grunt, kompliert den geschriebenen Code in das von Browsern gleichermaßen wie bei JavaScript-Komplierungen interpretierbare ECMA Script und arbeitet mit allen Technologien, die wir nutzen wollen, zusammen.
+Da sowohl TypeScript als auch Visual Studio ursprünglich von Microsoft stammen, sind auch diese beiden Komponenten aufeinander abgestimmt.
+
+### CSS (Cascading Style Sheets)
+
+CSS ist eine Sprache, die zur Konfiguration und Ausarbeitung der Darstellung von Anwendungen eingesetzt wird.
 
 ## Mobile
 
