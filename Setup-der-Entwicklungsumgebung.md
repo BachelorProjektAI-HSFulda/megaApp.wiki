@@ -5,10 +5,11 @@ Das zu entwickelnde Frontend für Synacta soll als App für Desktops und Handhel
 ## Vorgehen
 
 * Node.js installieren
-* Cordova npm installieren
-* Electron npm installieren
-* Typescript npm installieren
-* Git Repo clonen
+* "Node.js command prompt" starten und commands für Installationen eingeben:
+1.  Cordova npm installieren ("npm install -g cordova")
+2.  Electron npm installieren ("npm install -g electron")
+3.  Typescript npm installieren ("npm install -g typescript")
+* Git-Repository clonen
 * Fertig
 
 ## Struktur
