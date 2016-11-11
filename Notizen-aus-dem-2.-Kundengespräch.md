@@ -15,7 +15,6 @@
 ### Schlecht:
 
 - Navigation ist gewöhnungsbedürftig
-- 
 
 ## Entwurf 2:
 
