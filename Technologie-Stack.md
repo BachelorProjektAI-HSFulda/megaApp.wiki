@@ -47,7 +47,8 @@ Ionic 2 als SDK bringt in seiner Welt bereits die Technologien Angular, Cordova,
 - [Build a Todo App](http://www.joshmorony.com/build-a-todo-app-from-scratch-with-ionic-2-video-tutorial/)
 - [Angular and Ionic Concepts](http://www.joshmorony.com/ionic-2-first-look-series-new-angular-2-concepts-syntax/)
 - [Video2Brain: Ionic Grundlagen](https://www.video2brain.com/de/videotraining/ionic-grundlagen)
-- [Ionic Creator: Create UI with a UI](http://ionic.io/products/creator?utm_source=ionichome&utm_medium=sectional&utm_campaign=Creator%20Framework%20CTA)
+- [Ionic Creator: Create UI with a UI](http://ionic.io/products/creator)
+- [video2brain Kurs zu Cordova, Ionic, Angular und Typescript](https://www.video2brain.com/de/videotraining/cross-plattform-apps-mit-cordova-ionic-typescript-und-visual-studio)
 
 ## Desktop
 
