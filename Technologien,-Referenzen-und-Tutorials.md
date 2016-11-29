@@ -96,7 +96,6 @@ WebPack baut aus dem Angular2-Code eine valide HTML/CSS/JS Webseite.
 - [Angular Architecture Overview](https://angular.io/docs/ts/latest/guide/architecture.html)
 - [How the HttpModule works](https://medium.com/google-developer-experts/angular-2-introduction-to-new-http-module-1278499db2a0#.8si9ap7ad)
 - [Guide to Dependency Injection](http://blog.thoughtram.io/angular/2015/05/18/dependency-injection-in-angular-2.html)
-- 
 
 ### Cordova
 
