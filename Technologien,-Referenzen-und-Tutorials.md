@@ -19,6 +19,7 @@ Dazu kommen grundlegende Technologien wie:
 - Sass
 - Gulp
 - Bower
+- Jasmine
 
 **Sehr zu empfehlen sind die Tutorials auf video2brain!** Dauer eines Tutorials etwa 4 Stunden. Nach etwa 2 Stunden hat man aber bereits die Basics drauf und den groben Überblick.
 
