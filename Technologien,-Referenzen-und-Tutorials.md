@@ -30,6 +30,11 @@ TypeScript ist eine Erweiterung von JavaScript, welche die unkomplizierte Typisi
 TypeScript harmoniert stark mit dem von uns gewählten Task-Runner Grunt, kompiliert den geschriebenen Code in das von Browsern gleichermaßen wie bei JavaScript-Komplierungen interpretierbare ECMA Script und arbeitet mit allen Technologien, die wir nutzen wollen, zusammen.
 Da sowohl TypeScript als auch Visual Studio ursprünglich von Microsoft stammen, sind auch diese beiden Komponenten aufeinander abgestimmt.
 
+**Material**
+
+- [Guide to JSON-Deserializer](http://cloudmark.github.io/Json-Mapping/)
+- [Guide to Type-Assertion and Casting](https://basarat.gitbooks.io/typescript/content/docs/types/type-assertion.html)
+
 ### CSS (Cascading Style Sheets)
 
 CSS ist eine Sprache, die zur Konfiguration und Ausarbeitung der Darstellung von Anwendungen eingesetzt wird.
@@ -90,6 +95,8 @@ WebPack baut aus dem Angular2-Code eine valide HTML/CSS/JS Webseite.
 - [Angular Quickstart Project](https://angular.io/docs/ts/latest/quickstart.html)
 - [Angular Architecture Overview](https://angular.io/docs/ts/latest/guide/architecture.html)
 - [How the HttpModule works](https://medium.com/google-developer-experts/angular-2-introduction-to-new-http-module-1278499db2a0#.8si9ap7ad)
+- [Guide to Dependency Injection](http://blog.thoughtram.io/angular/2015/05/18/dependency-injection-in-angular-2.html)
+- 
 
 ### Cordova
 
@@ -122,6 +129,23 @@ reflect-metadata
 systemjs: Modul Loader für ES2015 Module
 
 ## Tools
+
+### Jasmine (Unit-Tests)
+
+Jasmine ist ein Unit-Test-Framework welches auf der Konsole und in Visual Studio funktioniert.
+
+**Material**
+
+- [Guide to Jasmine in Visual Studio](https://taco.visualstudio.com/en-us/docs/unit-test-03-basic-testing/)
+- [Guide to Jasmine in Visual Studio Code and Console](https://blog.tonysneed.com/2016/02/27/visual-studio-code-typescript-part-2/)
+
+### Json2TS
+
+Dieses Tool ermöglicht es aus JSON-Dateien und Modell-Definitionen TypeScript-Interfaces zu generieren.
+
+**Material**
+
+- [Json2TS.com Homepage](http://json2ts.com/)
 
 ### Git
 
